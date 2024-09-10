@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="databsase" id="08C8AB38-0AA9-C410-C878-42FFB1AED015" version="3.5">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:10:00 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>08C8AB38-0AA9-C410-C878-42FFB1AED015</designId>
+</OSDM_Design>

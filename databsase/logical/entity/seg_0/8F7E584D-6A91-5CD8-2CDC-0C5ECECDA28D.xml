@@ -1,0 +1,131 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8F7E584D-6A91-5CD8-2CDC-0C5ECECDA28D" name="Kelas">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:20:21 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Kode_Kelas" id="59AB792F-E292-4623-FB20-3B16B735FFBC">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:20:27 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nama_Kelas" id="137C380F-FCD3-083F-69FA-CF05A8AF3431">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:20:45 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Prodi" id="E733FE08-8851-574B-E32C-43E7C09EB002">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:21:20 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Jumlah Mahasiswa" id="876491B5-A716-49A1-A67F-6E44E9F29EB9">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:21:45 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Wali Kelas" id="ED14E1B1-2211-5D9E-28E1-4FDC40D57A65">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:22:20 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Tahun Ajaran" id="2105BE99-1585-9580-F45D-33AFD1D97786">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:22:39 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Kode jadwal" id="7E3CE279-D241-5706-925D-57BEFC8062F2">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:02:26 UTC</createdTime>
+<generatorID>D1B191F7-01CA-215B-B352-CBF503373A5B</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<referedAttribute>91F0B39B-FA72-0FF5-C58E-A16D365646BC</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="9955C65D-F4E0-E4E8-6FBA-C3290879C3ED" name="Kelas PK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:46:05 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>59AB792F-E292-4623-FB20-3B16B735FFBC</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

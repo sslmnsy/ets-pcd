@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="05A17EDE-EFBA-6CA6-1238-B5076868A98D" name="Dosen">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>D034A3B5-9C93-B4B6-9CAE-69C4570BCB5A</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Kode_jadwal" id="032277F3-71F4-2273-41A2-123ABBEACED6">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>91F0B39B-FA72-0FF5-C58E-A16D365646BC</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="744BA95D-BC4E-5B76-DDA7-ED2D6A57E73E" referredColumn="E6130FB8-DE95-E517-B6E7-B122B924A96A"/>
+</associations>
+</Column>
+<Column name="NIP" id="5667E70A-F11A-6D80-DFAC-6E17B5C07D6E">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>DBAFF17B-1485-554C-DCDE-9D887CF84061</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Nama_Dosen" id="0AC87A7B-BF67-DAEF-980A-C349A330DE7E">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>CACCCEC9-A773-5A17-7477-E7B3E4EB8B7C</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Departemen" id="C8282F5B-9BBA-9F1F-78C7-4DA875645FDB">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>E46B8CC9-1684-958D-B5C6-0E983AF51C75</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="743BCDE7-15CB-05FB-3136-3C035F34B841" name="Dosen_PK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>67FEBF02-4AEB-24A1-3925-66628BA7E51A</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="032277F3-71F4-2273-41A2-123ABBEACED6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EFAE1EA7-CEB6-B8FB-C85B-1183BDDF9115" name="Dosen_PKv1">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>C95354C6-2B43-A50E-5CCD-1FF3085A7DA5</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5667E70A-F11A-6D80-DFAC-6E17B5C07D6E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="70407869-4185-2453-71B2-830CB5F624AC" name="Dosen_Jadwal_Mata_Kuliah_FK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>74872918-E076-CE47-4115-F7B0A6296C15</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="032277F3-71F4-2273-41A2-123ABBEACED6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

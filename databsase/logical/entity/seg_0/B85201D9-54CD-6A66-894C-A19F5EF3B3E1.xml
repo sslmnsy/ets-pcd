@@ -1,0 +1,144 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="B85201D9-54CD-6A66-894C-A19F5EF3B3E1" name="Jadwal Mata Kuliah">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:12:27 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Kode jadwal" id="91F0B39B-FA72-0FF5-C58E-A16D365646BC">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:12:58 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Hari" id="E3571FB1-5841-563D-EEDC-4A52600E65A5">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:14:50 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Ruang" id="881840A2-C651-60CD-1248-60CC9834CDBF">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:16:18 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Tipe Kelas" id="54FAF519-CA3B-2A14-9D35-486E1800D0B3">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:16:42 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Semester" id="06C6E4C3-693A-ABF4-B70C-37BBC71F7572">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:18:06 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Kelas" id="88816EFD-9656-41DD-4A54-ED365F863D67">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:18:40 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nama Mata Kuliah" id="24BA8280-4DDA-E09C-76E6-A1A73FA68950">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:19:28 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Dosen" id="0EF6C282-8C10-973C-277C-FECDC51B504A">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:58:38 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="67FEBF02-4AEB-24A1-3925-66628BA7E51A" name="Jadwal Mata Kuliah PK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:47:10 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>91F0B39B-FA72-0FF5-C58E-A16D365646BC</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

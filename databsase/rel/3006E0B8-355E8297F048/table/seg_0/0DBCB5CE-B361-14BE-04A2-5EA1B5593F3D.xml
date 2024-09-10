@@ -1,0 +1,116 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0DBCB5CE-B361-14BE-04A2-5EA1B5593F3D" name="Mahasiswa">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>704E0F33-3036-518C-CEAB-5B9C4D3D4C1C</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="NIM" id="098DCA18-BBDD-5A40-36EE-0F8D0B622C7B">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>4E554825-304C-4E5A-A568-8CEE0360530F</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Nama" id="1DD4B415-7947-89A0-C4B0-8AA0BE6D5F95">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>01FAC433-B593-03E7-96F6-79768771DCFF</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Jurusan" id="579B4F09-09A8-BE74-F54C-1B2C2C84DB47">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>7BC91C50-AF48-79FF-A90C-DCB02D7344DF</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Semester" id="56C0A626-F7E8-B16B-372F-8C58AE716CA6">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>17DABFFD-1B64-420D-0967-7377D5E72D2F</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IPK" id="588FCEB3-EB3F-6FB2-9F00-93A482819EF0">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>B8AF056F-FD8D-92E0-A180-3105D820CE90</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT020</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Kelas_Kode_Kelas" id="DCC2D439-8C59-E4C6-9205-46779A853FFD">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>D74F837C-E372-6DFA-D6FD-1BA024ED2FF7</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="684FE85E-3186-637E-E6B8-E3C2720C2EC5" referredColumn="37010D15-982C-C6E1-6C59-5B4AD759C21E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6AF716A5-46FE-70F4-2CE0-7DEE9ADECC64" name="Mahasiswa_PK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>1BE56D97-F993-F5FD-98DC-001E34A4AB2C</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="098DCA18-BBDD-5A40-36EE-0F8D0B622C7B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3D62A706-A2C9-0D3F-F86C-826785C079A3" name="Mahasiswa_Kelas_FK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>9B179ADA-8993-99C7-DEAD-C195BAE0D0ED</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DCC2D439-8C59-E4C6-9205-46779A853FFD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

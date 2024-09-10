@@ -1,0 +1,128 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6BDC8596-4E1F-B0D0-0EE2-CD31D1CFF898" name="Jadwal_Mata_Kuliah">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>B85201D9-54CD-6A66-894C-A19F5EF3B3E1</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Kode_jadwal" id="E6130FB8-DE95-E517-B6E7-B122B924A96A">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>91F0B39B-FA72-0FF5-C58E-A16D365646BC</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Hari" id="8A7EC200-CCE1-1816-0B31-3EBC7967E2BF">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>E3571FB1-5841-563D-EEDC-4A52600E65A5</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Ruang" id="616AD251-5DDB-7A60-4153-7532EB9F3A1A">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>881840A2-C651-60CD-1248-60CC9834CDBF</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Tipe_Kelas" id="E99FD1A4-7B4E-01C0-501F-1780CCA2EAE4">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>54FAF519-CA3B-2A14-9D35-486E1800D0B3</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Semester" id="6098FAF9-E003-A940-E5C2-EE3F4ED0AC0F">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>06C6E4C3-693A-ABF4-B70C-37BBC71F7572</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Kelas" id="84396989-2C9E-2C06-CB11-B195822CC352">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>88816EFD-9656-41DD-4A54-ED365F863D67</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Nama_Mata_Kuliah" id="61EADA58-631D-F021-7DEF-15E78530C819">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>24BA8280-4DDA-E09C-76E6-A1A73FA68950</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Dosen" id="3D5A7464-9288-0F58-1784-A589C2713B93">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>0EF6C282-8C10-973C-277C-FECDC51B504A</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F139BF69-E902-4872-0CEC-32C57CA6B041" name="Jadwal_Mata_Kuliah_PK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>67FEBF02-4AEB-24A1-3925-66628BA7E51A</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E6130FB8-DE95-E517-B6E7-B122B924A96A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

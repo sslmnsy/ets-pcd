@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="684FE85E-3186-637E-E6B8-E3C2720C2EC5" containerWithKeyObject="0DBCB5CE-B361-14BE-04A2-5EA1B5593F3D" localFKIndex="3D62A706-A2C9-0D3F-F86C-826785C079A3" name="Mahasiswa_Kelas_FK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>9B179ADA-8993-99C7-DEAD-C195BAE0D0ED</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<referredTableLongName>Kelas</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>2D9C603F-72D1-16E8-3A77-4E5DE55A46C1</referredTableID>
+<keyObject>4B3C5F8B-452E-C1EC-5CA8-7049A872C412</keyObject>
+<referredKeyID>4B3C5F8B-452E-C1EC-5CA8-7049A872C412</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>Kode_Kelas</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,78 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E755AA14-DD67-9111-CA64-C0BAEE375B02" name="Mengambil">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<ordsAlias>relation_3</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Mahasiswa_NIM" id="E93264C7-ADBA-E07A-9650-FE7B58DF2501">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1D6422A7-A207-B692-F1CE-84F87402AF6A" referredColumn="098DCA18-BBDD-5A40-36EE-0F8D0B622C7B"/>
+</associations>
+</Column>
+<Column name="Mata_Kuliah_Kode_jadwal" id="A51E3A7F-C9BF-E976-02BC-0F25B35F1306">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2B318A52-0C42-6F39-2768-1FCAEC10A307" referredColumn="D677D012-080C-9BE1-AB18-FA131143611D"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A8B49A05-77A4-C1DC-136D-70B331C2566C" name="Relation_3_PK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E93264C7-ADBA-E07A-9650-FE7B58DF2501"/>
+<colUsage columnID="A51E3A7F-C9BF-E976-02BC-0F25B35F1306"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0631F3B6-D965-8884-C243-E93B8E71863E" name="Relation_3_Mahasiswa_FK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>B64A802D-6E54-EAE2-FE7F-F50F12B49238</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E93264C7-ADBA-E07A-9650-FE7B58DF2501"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BFCC2A64-7DBA-B0C5-709D-CA9E978D37EC" name="Relation_3_Mata_Kuliah_FK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>B64A802D-6E54-EAE2-FE7F-F50F12B49238</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A51E3A7F-C9BF-E976-02BC-0F25B35F1306"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

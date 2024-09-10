@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="1D6422A7-A207-B692-F1CE-84F87402AF6A" containerWithKeyObject="E755AA14-DD67-9111-CA64-C0BAEE375B02" localFKIndex="0631F3B6-D965-8884-C243-E93B8E71863E" name="Relation_3_Mahasiswa_FK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>B64A802D-6E54-EAE2-FE7F-F50F12B49238</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<referredTableLongName>Mahasiswa</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>0DBCB5CE-B361-14BE-04A2-5EA1B5593F3D</referredTableID>
+<keyObject>6AF716A5-46FE-70F4-2CE0-7DEE9ADECC64</keyObject>
+<referredKeyID>6AF716A5-46FE-70F4-2CE0-7DEE9ADECC64</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>NIM</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4008481B-E65E-3E1A-7F94-C84ABE8FB71F" name="Mata_Kuliah">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>0CA2B8D1-9CC2-C147-C188-67416F2C5717</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Kode_jadwal" id="D677D012-080C-9BE1-AB18-FA131143611D">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>91F0B39B-FA72-0FF5-C58E-A16D365646BC</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D8CD906C-6A06-7B8F-983E-9B5FA87AEC17" referredColumn="E6130FB8-DE95-E517-B6E7-B122B924A96A"/>
+</associations>
+</Column>
+<Column name="Kode_Mata_Kuliah" id="BEF57B23-2AA7-46C3-79C5-247650FDA60F">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>F0FD8748-BCAA-E777-F20A-388A23A7693D</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Nama_Mata_Kuliah" id="1B6EA7C2-045F-20AE-EB3E-CC9FF5331273">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>75FD91A3-96DF-F709-78A9-4C636888DAD7</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SKS" id="C6B1156B-3CEB-D360-6C77-FAD031027A54">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>DC96FB54-B49D-DAF4-2EB5-A3AE636B9AF3</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C0C29B82-C48B-AA5C-8BCE-FC98D2CE64B7" name="Mata_Kuliah_PK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>67FEBF02-4AEB-24A1-3925-66628BA7E51A</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D677D012-080C-9BE1-AB18-FA131143611D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6A9CB290-CD1F-4B38-F8B3-6EFE639436E2" name="Mata_Kuliah_PKv1">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>A15384E9-F9F6-B318-9978-5D7F6C5207AC</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BEF57B23-2AA7-46C3-79C5-247650FDA60F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F9FCB8B9-BE1F-129E-AFE8-4274AD85791B" name="Mata_Kuliah_Jadwal_Mata_Kuliah_FK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>56CE9108-09FD-7ED8-A590-4CD46E975500</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D677D012-080C-9BE1-AB18-FA131143611D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

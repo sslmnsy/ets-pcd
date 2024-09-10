@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="4FF26A6D-FD19-61C4-0FA2-05F37D6E3F47" containerWithKeyObject="329E15C1-4C47-23F2-5E88-10595FE9D090" localFKIndex="F71178CF-D616-650F-7962-3FC78C49D75C" name="Ruang_Kelas_Jadwal_Mata_Kuliah_FK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 22:04:14 UTC</createdTime>
+<generatorID>ECC08162-21DF-4BB9-5865-05F79AB63BC2</generatorID>
+<ownerDesignName>databsase</ownerDesignName>
+<referredTableLongName>Jadwal_Mata_Kuliah</referredTableLongName>
+<arc>2AD1B8C0-E3E8-D02D-B1B3-54880A3FC860</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>6BDC8596-4E1F-B0D0-0EE2-CD31D1CFF898</referredTableID>
+<keyObject>F139BF69-E902-4872-0CEC-32C57CA6B041</keyObject>
+<referredKeyID>F139BF69-E902-4872-0CEC-32C57CA6B041</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Kode_jadwal</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

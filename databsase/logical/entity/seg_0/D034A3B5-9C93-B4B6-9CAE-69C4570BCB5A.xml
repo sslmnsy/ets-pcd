@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D034A3B5-9C93-B4B6-9CAE-69C4570BCB5A" name="Dosen">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:27:03 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>B85201D9-54CD-6A66-894C-A19F5EF3B3E1</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="NIP" id="DBAFF17B-1485-554C-DCDE-9D887CF84061">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:27:08 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nama Dosen" id="CACCCEC9-A773-5A17-7477-E7B3E4EB8B7C">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:27:34 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Departemen" id="E46B8CC9-1684-958D-B5C6-0E983AF51C75">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:27:59 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C95354C6-2B43-A50E-5CCD-1FF3085A7DA5" name="Dosen PK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-10 21:47:00 UTC</createdTime>
+<ownerDesignName>databsase</ownerDesignName>
+<engineerTo>
+<item key="3006E0B8-5D41-9CEC-F632-355E8297F048" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>DBAFF17B-1485-554C-DCDE-9D887CF84061</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
