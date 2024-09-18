@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="19743B22-3358-5CEB-C387-ECF205BB00D0" name="Perguruan_Tinggi">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:35:00 UTC</createdTime>
+<generatorID>71A55453-0A1D-AC7F-63C8-4C356B57E8C5</generatorID>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Kode_PT" id="F8E0F924-40E5-C77D-8912-ABAA414C40B8">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:35:00 UTC</createdTime>
+<generatorID>0E61B43C-93AB-5EA1-9C0E-78AC263BBC57</generatorID>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Nama_PT" id="0E0568DD-877D-7B0F-25F4-00C3975A9C25">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:35:00 UTC</createdTime>
+<generatorID>DA194933-45D1-7DBB-BEA0-A11C73965A4C</generatorID>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Mahasiswa_NIM" id="5DDAD06F-866B-8463-9229-18843317C5DE">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:35:00 UTC</createdTime>
+<generatorID>EF2D3429-FD10-A193-34C0-3763B1FA8FAB</generatorID>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="52A22175-D526-3DC1-FB09-345E1BBA16C3" referredColumn="F8CE1DE2-19A0-BFFD-A93D-11477DBE12B6"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B3A8CB69-E743-54FA-328D-1BEFB8C00446" name="Perguruan_Tinggi_PK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:35:00 UTC</createdTime>
+<generatorID>5AF61476-4452-5C93-5079-59B74A08059F</generatorID>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F8E0F924-40E5-C77D-8912-ABAA414C40B8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3588747B-0885-61A7-18E8-E441113AD269" name="Perguruan_Tinggi_Mahasiswa_FK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:35:00 UTC</createdTime>
+<generatorID>217F4192-AF71-103C-B24D-8D854287AC96</generatorID>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5DDAD06F-866B-8463-9229-18843317C5DE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

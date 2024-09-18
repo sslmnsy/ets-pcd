@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Ada" directorySegmentName="seg_0" id="217F4192-AF71-103C-B24D-8D854287AC96">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:32:32 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<sourcePk>3E7A90B4-CA1E-4A02-4EC2-6E4015128037</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>134A3AD0-C6E7-13DE-935A-1A8F53D180B9</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>71A55453-0A1D-AC7F-63C8-4C356B57E8C5</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

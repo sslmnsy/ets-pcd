@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="71A55453-0A1D-AC7F-63C8-4C356B57E8C5" name="Perguruan_Tinggi">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:18:16 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Kode_PT" id="0E61B43C-93AB-5EA1-9C0E-78AC263BBC57">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:18:44 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nama_PT" id="DA194933-45D1-7DBB-BEA0-A11C73965A4C">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:19:09 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NIM" id="EF2D3429-FD10-A193-34C0-3763B1FA8FAB">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:32:32 UTC</createdTime>
+<generatorID>217F4192-AF71-103C-B24D-8D854287AC96</generatorID>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<referedAttribute>9B174C81-3C88-04F7-9CB0-52A86BC37F62</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="5AF61476-4452-5C93-5079-59B74A08059F" name="Perguruan_Tinggi PK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:19:06 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0E61B43C-93AB-5EA1-9C0E-78AC263BBC57</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

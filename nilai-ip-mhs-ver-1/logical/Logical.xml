@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="43C93981-A563-1A81-6A56-980586AEC076" mainViewID="FB80BB58-0F99-9246-D19B-619D9D5942DE">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:08:38 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

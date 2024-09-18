@@ -1,0 +1,86 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="134A3AD0-C6E7-13DE-935A-1A8F53D180B9" name="Mahasiswa">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:10:48 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="NIM" id="9B174C81-3C88-04F7-9CB0-52A86BC37F62">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:11:07 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nama_Mhs" id="B2C89D33-A7F7-07B5-ACC5-C520003105E3">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:12:09 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Jurusan" id="0603DFC6-D7EF-092D-5837-29EE2025981A">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:12:51 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Semester" id="83BEA50F-5B36-AA63-0FB6-8B45BEC83EA9">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:13:18 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="3E7A90B4-CA1E-4A02-4EC2-6E4015128037" name="Mahasiswa PK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:11:58 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>9B174C81-3C88-04F7-9CB0-52A86BC37F62</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="nilai-ip-mhs-ver-1" id="605DA52E-8831-0E18-60CB-C0F6BDAC9CE6" version="3.5">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:08:38 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>605DA52E-8831-0E18-60CB-C0F6BDAC9CE6</designId>
+</OSDM_Design>

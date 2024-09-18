@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="43A685FA-DC8A-A9C9-6B53-DBDE69BE986E" name="Mata_Kuliah">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:16:50 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Kode_MK" id="437CACA9-B22A-783B-CD3B-A2DF7A128493">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:17:16 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nama_MK" id="687CF7D1-7B88-2B90-3066-36479CDDABDD">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:17:49 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NIM" id="CC1F3BB9-D477-44EF-DF60-67C6703EE8CA">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:33:14 UTC</createdTime>
+<generatorID>3B92EB55-D3AD-0364-2CB9-E82C5ADD8FCC</generatorID>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<referedAttribute>9B174C81-3C88-04F7-9CB0-52A86BC37F62</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="897F5208-4070-A91C-78C2-519457249340" name="Mata_Kuliah PK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:17:46 UTC</createdTime>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<engineerTo>
+<item key="C590DA20-00BF-A2B7-1DA1-CAF02F5A5800" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>437CACA9-B22A-783B-CD3B-A2DF7A128493</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

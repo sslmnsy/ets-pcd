@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="2BF7B1D5-33CF-3FC4-5132-085CD4592C6D" containerWithKeyObject="3BCB4A84-C674-BBB3-5355-EDC718898089" localFKIndex="FD03FA34-3907-D79F-AA8C-1637020CBE8E" name="Nilai_MK_Mata_Kuliah_FK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:35:00 UTC</createdTime>
+<generatorID>913D2EE4-8A51-DBBF-131E-83FE43831C0E</generatorID>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<referredTableLongName>Mata_Kuliah</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>DE698675-8C0A-05C5-35AF-0AB8DEE80BB5</referredTableID>
+<keyObject>35F02369-874E-E1B4-4275-812FC3AF91DA</keyObject>
+<referredKeyID>35F02369-874E-E1B4-4275-812FC3AF91DA</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Kode_MK</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

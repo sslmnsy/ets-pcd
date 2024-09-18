@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3BCB4A84-C674-BBB3-5355-EDC718898089" name="Nilai_MK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:35:00 UTC</createdTime>
+<generatorID>BA316844-9E74-B212-7122-D47440F6C483</generatorID>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Kode_MK" id="BF21DAFA-CC28-778B-0C21-29141A723492">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:35:00 UTC</createdTime>
+<generatorID>437CACA9-B22A-783B-CD3B-A2DF7A128493</generatorID>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2BF7B1D5-33CF-3FC4-5132-085CD4592C6D" referredColumn="4F248608-198C-83C8-C457-60ECE890FB58"/>
+</associations>
+</Column>
+<Column name="Jumlah_Nilai" id="6DB53B01-2862-2FE9-F906-3434FB8A5374">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:35:00 UTC</createdTime>
+<generatorID>B6D6A868-923F-57D2-54CB-B11F5EB151F0</generatorID>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="94E66CBF-379E-A9BB-C586-D5DB5A499742" name="Nilai_MK_PK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:35:00 UTC</createdTime>
+<generatorID>897F5208-4070-A91C-78C2-519457249340</generatorID>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BF21DAFA-CC28-778B-0C21-29141A723492"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FD03FA34-3907-D79F-AA8C-1637020CBE8E" name="Nilai_MK_Mata_Kuliah_FK">
+<createdBy>SALMA NESYA PUTRI S</createdBy>
+<createdTime>2024-09-17 22:35:00 UTC</createdTime>
+<generatorID>913D2EE4-8A51-DBBF-131E-83FE43831C0E</generatorID>
+<ownerDesignName>nilai-ip-mhs-ver-1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BF21DAFA-CC28-778B-0C21-29141A723492"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
